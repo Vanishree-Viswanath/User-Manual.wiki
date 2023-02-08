@@ -11,5 +11,5 @@
 7. On the Gangway location page, it will display two tabs: **Gangway location and flow direction.**
 8. You must select one of the available locations, select the Flow direction from a drop-down list, and click on **"Continue"**. 
 9. It will upload the Active manifest list in your local storage.
-10. Click on the **left arrow <-** at the top left corner, which will navigate to the **main dashboard.**  
+10. Click on the **left arrow <-** at the top left corner, which will navigate to the **Main Dashboard.**  
 
